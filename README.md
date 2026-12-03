@@ -2,7 +2,7 @@
 
 **Full-Stack Developer · Information Systems Engineering student @ UTN FRC**
 
-Pilar, Córdoba, Argentina · [LinkedIn](https://www.linkedin.com/in/enzo-cardelli-758838420/) · [enzocardelli10@gmail.com](mailto:enzocardelli10@gmail.com)
+Córdoba, Argentina · [LinkedIn](https://www.linkedin.com/in/enzo-cardelli-758838420/) · [enzocardelli10@gmail.com](mailto:enzocardelli10@gmail.com)
 
 ## About me
 
