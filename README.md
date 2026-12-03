@@ -1,16 +1,27 @@
-## Hi there 👋
+# Enzo Valentino Cardelli
 
-<!--
-**Enzolynnn/Enzolynnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer · Information Systems Engineering student @ UTN FRC**
 
-Here are some ideas to get you started:
+Pilar, Córdoba, Argentina · [LinkedIn](https://www.linkedin.com/in/enzo-cardelli-758838420/) · [enzocardelli10@gmail.com](mailto:enzocardelli10@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+I'm a 4th-year Information Systems Engineering student focused on analytical problem-solving, scalable software architecture, and building full-stack web applications with Python, TypeScript, and relational databases.
+
+- 🎓 Studying Information Systems Engineering at Universidad Tecnológica Nacional (UTN FRC)
+- 🔨 Built a Full-Stack Commercial, Production & Current Accounts Management System (FastAPI, React, TypeScript, PostgreSQL, Vercel)
+- 🌱 Focused on software development, artificial intelligence, and cybersecurity
+- 🤖 Certified in AI & Workflow Automation (Universidad Nacional de Córdoba)
+- 🌎 Languages: Spanish (Native) · English (B2 – EF SET)
+
+## Tech Stack
+
+**Backend** Python · FastAPI · SQLModel · Pydantic · Node.js · Express.js · REST APIs · JWT
+
+**Frontend** React · TypeScript · Vite · Tailwind CSS · JavaScript (ES6+) · HTML5 · CSS3
+
+**Databases** PostgreSQL · Supabase · MySQL · SQL · Entity-Relationship (ER) Modeling
+
+**Tools & Infrastructure** Vercel (Serverless) · Git · GitHub · Linux (basic) · VS Code
+
+**Engineering & Methods** Agile (Scrum / Kanban) · Object-Oriented Programming (OOP) · TCP/IP Networks · AI & Workflow Automation
